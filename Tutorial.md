@@ -1,5 +1,3 @@
-# Tutorial
-
 ### Setup
 
 First of all you need to setup your credentials on onetime:
