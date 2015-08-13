@@ -88,6 +88,23 @@ onetime time alias list
 onetime time alias remove <name-of-your-alias>
 ```
 
+### Map target-process to harvest projects
+
+Use the following command to define a mapping:
+
+```
+onetime project map
+```
+
+Then if you start a time by a target project task, you wouldn't have to enter the harvest project.
+
+Also in order to list and remove mappings, do:
+
+```
+onetime project map list
+onetime project map remove
+```
+
 ### Manage configuration
 
 In order to view your configuration:
