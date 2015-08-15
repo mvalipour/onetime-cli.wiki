@@ -35,6 +35,8 @@ onetime time pause
 onetime time resume
 ```
 
+> You can alternatively use `t` as an alias to `time`, i.e. all of the above commands can be run like `onetime t ...`
+
 ### Finalise your time
 
 > Finalising a time means, stopping it (if running) and logging the time against it's task on target-process (if any). -- this is usually done once at the end of the day.
