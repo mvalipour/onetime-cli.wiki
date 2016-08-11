@@ -121,6 +121,11 @@ and to clear it:
 onetime config clear
 ```
 
+To avoid double entries in target process you need to configure where time is recorded (default is both):
+```
+onetime config set tp bug-time <value> where value: ['both', 'bug', 'user-story', 'both']
+```
+
 ### Directory specific defaults
 
 In case you want to avoid selecting the project every time you add a time *from a specific directory* you can add a `.onetime` file to the directory with the following content:
